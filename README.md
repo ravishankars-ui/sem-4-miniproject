@@ -1,4 +1,4 @@
-# CHEAT IEEE Machine Learning Benchmark
+# CHEAT IEEE Machine Learning
 
 > **Status:** Week 1 has started.
 
